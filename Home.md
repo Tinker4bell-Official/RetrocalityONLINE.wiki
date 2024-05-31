@@ -12,7 +12,7 @@ Just have a good computer with a browser that can support HTML. And have interne
 ...I don't know, It's your choice!
 
 ### When will updates come out?
-Updates will come out from time to time. It may be small things like new Retrocons or something big like a new Room!
+Updates will come out from time to time. It may be small things like new [Retrocons](https://github.com/Tinker4bell-Official/RetrocalityONLINE/wiki/Retrocons) or something big like a new Room!
 
 ### What can you do on RTO?
 As of right now, you can just join one room and move around in it. You can also use Retrocons and chat. (**VERY VERY BASIC**) But that's it as of now. Sorry. :(
